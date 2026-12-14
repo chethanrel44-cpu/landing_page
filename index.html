@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Product Name</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #18181b;
+      background: #fcfcfc;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 64px 20px;
+      text-align: center;
+    }
+    h1 {
+      font-size: 2.5rem;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+    .subtitle {
+      font-size: 1.125rem;
+      color: #52525b;
+      max-width: 600px;
+      margin: 0 auto 32px;
+    }
+    .cta {
+      display: inline-block;
+      background: #2563eb;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 14px 28px;
+      border-radius: 8px;
+    }
+    .cta:hover { background: #1d4ed8; }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 64px;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e4e4e7;
+      border-radius: 12px;
+      padding: 24px;
+    }
+    .card h2 { font-size: 1.1rem; margin-bottom: 8px; }
+    .card p { font-size: 0.95rem; color: #52525b; }
+    footer {
+      margin-top: 64px;
+      font-size: 0.875rem;
+      color: #71717a;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Clear headline that states the benefit</h1>
+    <p class="subtitle">
+      One short sentence explaining what your product or service does and who it helps.
+    </p>
+    <a class="cta" href="mailto:hello@example.com">Get Started</a>
+
+    <section class="features">
+      <div class="card">
+        <h2>Fast setup</h2>
+        <p>Highlight the first key result users get right away.</p>
+      </div>
+      <div class="card">
+        <h2>Less manual work</h2>
+        <p>Explain the main bottleneck your offering removes.</p>
+      </div>
+      <div class="card">
+        <h2>Built to scale</h2>
+        <p>Add a short proof point, metric, or guarantee.</p>
+      </div>
+    </section>
+
+    <footer>&copy; 2026 Your Brand Name</footer>
+  </main>
+</body>
+</html>
